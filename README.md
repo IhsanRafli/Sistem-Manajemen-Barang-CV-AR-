@@ -94,6 +94,6 @@ d:\APP Video\
 2. Atur environment variables untuk **Preview** dan **Production**:
    - `SUPABASE_URL`
    - `SUPABASE_ANON_KEY`
-3. Deploy. Konfigurasi `vercel.json` menjalankan build aset frontend dan menyediakan API melalui Vercel Function.
+3. Deploy. Konfigurasi `vercel.json` menjalankan build aset frontend dan menyediakan API serta konfigurasi Supabase runtime melalui Vercel Functions.
 
-Jangan tambahkan `SUPABASE_SERVICE_ROLE_KEY` ke project Vercel. Build frontend hanya menerima URL Supabase dan anon key; jangan commit `.env`. Untuk deploy melalui CLI, jalankan `npx vercel login`, lalu `npx vercel --prod`.
+Jangan tambahkan `SUPABASE_SERVICE_ROLE_KEY` ke project Vercel. Jangan commit `.env`. Untuk deploy melalui CLI, jalankan `npx vercel login`, lalu `npx vercel --prod`.

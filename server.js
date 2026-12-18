@@ -199,7 +199,7 @@ function createAppServer() {
       return;
     }
 
-    if (pathname === '/js/config.js' && req.method === 'GET') {
+    if ((pathname === '/js/config.js' || pathname === '/api/config.js') && req.method === 'GET') {
       const configPath = path.join(PUBLIC_DIR, 'js', 'config.js');
       fs.readFile(configPath, 'utf8', (error, contents) => {
         if (error) {

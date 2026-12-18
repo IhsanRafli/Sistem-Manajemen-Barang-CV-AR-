@@ -101,4 +101,8 @@ test('HTTP server enforces security headers, blocks .env/data, and requires Bear
   assert.equal(configRes.statusCode, 200);
   assert.ok(!configRes.body.includes('INITIAL_BARANG'));
   assert.ok(!configRes.body.includes('INITIAL_USERS'));
+
+  const vercelConfigRes = await invokeServer(server, { url: '/api/config.js' });
+  assert.equal(vercelConfigRes.statusCode, 200);
+  assert.ok(vercelConfigRes.body.includes('SUPABASE_CONFIG'));
 });

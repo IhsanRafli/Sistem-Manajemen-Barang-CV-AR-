@@ -3,7 +3,7 @@
   "outputDirectory": "dist",
   "functions": {
     "api/[...route].js": {
-      "includeFiles": "node_modules/@supabase/supabase-js/**"
+      "includeFiles": "js/config.js"
     }
   },
   "headers": [
