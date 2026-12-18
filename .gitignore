@@ -7,3 +7,4 @@ __pycache__/
 *.py[cod]
 /data/
 /daftar-barang (1).xlsx
+/dist/

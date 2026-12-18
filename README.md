@@ -87,3 +87,13 @@ d:\APP Video\
    npm start
    ```
    Akses aplikasi di `http://localhost:3000`.
+
+## 4. DEPLOY KE VERCEL
+
+1. Import repository GitHub ini ke Vercel sebagai project baru.
+2. Atur environment variables untuk **Preview** dan **Production**:
+   - `SUPABASE_URL`
+   - `SUPABASE_ANON_KEY`
+3. Deploy. Konfigurasi `vercel.json` menjalankan build aset frontend dan menyediakan API melalui Vercel Function.
+
+Jangan tambahkan `SUPABASE_SERVICE_ROLE_KEY` ke project Vercel. Build frontend hanya menerima URL Supabase dan anon key; jangan commit `.env`. Untuk deploy melalui CLI, jalankan `npx vercel login`, lalu `npx vercel --prod`.
