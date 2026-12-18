@@ -1,0 +1,28 @@
+{
+  "name": "pt-teknologi-handal-nusantara-inventory",
+  "version": "2.2.0",
+  "description": "Sistem Informasi Manajemen Stok Barang dan Pelacakan Tujuan - PT. TEKNOLOGI HANDAL NUSANTARA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "lint:syntax": "node -e \"const fs=require('fs'),cp=require('child_process');['server.js','scripts/migrate_to_supabase.js','scripts/provision_auth_users.js',...fs.readdirSync('js').filter(f=>f.endsWith('.js')).map(f=>'js/'+f)].forEach(f=>cp.execFileSync(process.execPath,['-c',f],{stdio:'inherit'}));console.log('Syntax OK')\"",
+    "migrate:supabase": "node scripts/migrate_to_supabase.js",
+    "provision:auth": "node scripts/provision_auth_users.js",
+    "import": "python scripts/import_barang.py",
+    "import:dry": "python scripts/import_barang.py --dry-run"
+  },
+  "keywords": [
+    "inventory",
+    "stok-barang",
+    "manajemen-gudang",
+    "pelacakan-tujuan"
+  ],
+  "author": "PT. TEKNOLOGI HANDAL NUSANTARA",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "dotenv": "^18.0.10"
+  }
+}

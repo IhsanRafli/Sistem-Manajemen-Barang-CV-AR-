@@ -1,0 +1,103 @@
+/* ==========================================================================
+   PRINT STYLESHEET - CETAK LAPORAN & SURAT JALAN
+   PT. TEKNOLOGI HANDAL NUSANTARA
+   ========================================================================== */
+
+@media print {
+  /* Sembunyikan elemen navigasi, sidebar, header web, dan tombol aksi */
+  .app-sidebar,
+  .app-header,
+  .sidebar-backdrop,
+  .mobile-menu-btn,
+  .toast-container,
+  .action-btn-group,
+  .btn,
+  .panel-header button,
+  .pagination-wrapper,
+  .modal-close-btn,
+  .modal-footer,
+  #barang-search-input,
+  #barang-filter-kategori,
+  #barang-filter-status,
+  .d-print-none {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+
+  .app-main {
+    margin-left: 0 !important;
+    padding: 0 !important;
+  }
+
+  .app-content-body {
+    padding: 0 !important;
+  }
+
+  /* Modals saat dicetak */
+  .modal-backdrop.active {
+    position: static !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .modal-window {
+    box-shadow: none !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    border: none !important;
+  }
+
+  .modal-body {
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .surat-jalan-document {
+    border: 1px solid #000 !important;
+    padding: 20px !important;
+    box-shadow: none !important;
+  }
+
+  .sj-company-name {
+    color: #000 !important;
+  }
+
+  .sj-doc-title {
+    color: #000 !important;
+  }
+
+  .sj-table th, .sj-table td {
+    border: 1px solid #000 !important;
+    color: #000 !important;
+  }
+
+  /* Laporan Cetak */
+  .data-table {
+    border: 1px solid #000 !important;
+  }
+
+  .data-table th, .data-table td {
+    border: 1px solid #000 !important;
+    color: #000 !important;
+    padding: 6px 10px !important;
+    font-size: 10pt !important;
+  }
+
+  .content-panel {
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .badge {
+    border: 1px solid #000 !important;
+    background: transparent !important;
+    color: #000 !important;
+  }
+}

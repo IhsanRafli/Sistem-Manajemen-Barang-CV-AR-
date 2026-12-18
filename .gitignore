@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules/
+npm-debug.log*
+__pycache__/
+*.py[cod]
+/data/
+/daftar-barang (1).xlsx
